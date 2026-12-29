@@ -1,0 +1,235 @@
+\documentclass[11pt]{article}
+\usepackage{evan}
+
+% ============================================================
+% TITLE
+% ============================================================
+
+\title{Spectral Graph Theory and PageRank}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+% Brief overview of the project.
+%
+% Introduce the problem of ranking webpages, the graph-theoretic
+% representation of the web, and PageRank as an eigenvector-based
+% approach to determining network importance.
+%
+% Briefly mention the mathematical framework and computational
+% implementation planned for the project.
+\end{abstract}
+
+\tableofcontents
+
+% ============================================================
+\section{Introduction}
+% ============================================================
+
+% Introduce the World Wide Web as a network of interconnected
+% information.
+%
+% Explain the problem of determining webpage importance.
+%
+% Discuss limitations of traffic-based ranking and simple
+% incoming-link counts.
+%
+% Introduce the central idea of recursively defined importance.
+%
+% State the objectives and scope of the project.
+
+% ============================================================
+\section{Graph-Theoretic Representation of the Web}
+% ============================================================
+
+\subsection{Directed Graphs}
+
+% Define a directed graph G = (V,E).
+%
+% Interpret vertices as webpages and directed edges as hyperlinks.
+%
+% Include a small illustrative graph.
+
+\subsection{Adjacency Matrices}
+
+% Introduce the adjacency matrix A of a directed graph.
+
+\[
+A_{ij} =
+\begin{cases}
+1 & \text{if page } i \text{ links to page } j, \\
+0 & \text{otherwise}.
+\end{cases}
+\]
+
+% Explain how the matrix encodes the hyperlink structure
+% of the network.
+
+\subsection{The Problem of Ranking}
+
+% Explain why in-degree alone is insufficient.
+%
+% Introduce the idea that links from important pages should
+% contribute more to the importance of a destination page.
+
+% ============================================================
+\section{The PageRank Model}
+% ============================================================
+
+\subsection{The Random Surfer}
+
+% Introduce a hypothetical surfer navigating the web by
+% randomly following hyperlinks.
+%
+% Explain how long-term visitation probabilities can represent
+% webpage importance.
+
+\subsection{Transition Probabilities}
+
+% Define a transition probability matrix P.
+%
+% Explain how outgoing links determine transition probabilities.
+%
+% Briefly address pages with no outgoing links.
+
+\subsection{Teleportation and the Damping Factor}
+
+% Explain the possibility of jumping to a randomly selected page
+% rather than following a hyperlink.
+%
+% Introduce the damping factor d.
+
+% ============================================================
+\section{Mathematical Formulation of PageRank}
+% ============================================================
+
+\subsection{The PageRank Equation}
+
+% Define the PageRank vector r and the teleportation vector v.
+%
+% Introduce the iterative PageRank equation.
+
+\[
+\mathbf{r}_{k+1}
+=
+dP^T\mathbf{r}_k
++
+(1-d)\mathbf{v}.
+\]
+
+% Explain each term and the meaning of iteration.
+
+\subsection{Stationary Distributions}
+
+% Explain the notion of a stationary probability distribution.
+%
+% Describe the PageRank vector as a fixed point of the
+% modified transition process.
+
+\subsection{The Eigenvector Interpretation}
+
+% Introduce the modified transition matrix G.
+%
+% Explain how the converged PageRank vector satisfies
+% an eigenvector equation.
+
+\[
+G^T\mathbf{r}=\mathbf{r}.
+\]
+
+% Explain why eigenvectors provide a natural mathematical
+% framework for recursively defined network importance.
+
+% ============================================================
+\section{Computational Method}
+% ============================================================
+
+\subsection{Iterative Computation}
+
+% Explain the initialization of PageRank scores and the
+% repeated application of the PageRank equation.
+
+% Introduce a convergence criterion.
+
+\[
+\|\mathbf{r}_{k+1}-\mathbf{r}_k\| < \varepsilon.
+\]
+
+% Explain the meaning of epsilon and the stopping condition.
+
+\subsection{Implementation and Efficiency}
+
+% Describe the proposed Python implementation.
+%
+% Discuss matrix operations and sparse graph representations.
+%
+% Briefly introduce the possible C++ implementation and
+% performance comparison.
+
+% ============================================================
+\section{Project Objectives and Investigations}
+% ============================================================
+
+% Describe the intended software and its capabilities.
+%
+% Include:
+% - Construction and visualization of directed networks.
+% - Computation of PageRank scores.
+% - Comparison with simpler ranking methods.
+% - Investigation of damping factor and convergence.
+% - Analysis of how network structure affects rankings.
+% - Computational performance evaluation.
+
+% ============================================================
+\section{Applications and Limitations}
+% ============================================================
+
+\subsection{Applications}
+
+% Webpage ranking and search engines.
+%
+% Citation networks and academic research.
+%
+% Social networks and importance analysis.
+%
+% Other interconnected information systems.
+
+\subsection{Limitations}
+
+% Explain that PageRank does not directly measure content
+% relevance or quality.
+%
+% Discuss dependence on network structure and hyperlink patterns.
+%
+% Mention that modern search engines use additional ranking
+% signals beyond PageRank.
+
+% ============================================================
+\section{Conclusion}
+% ============================================================
+
+% Summarize the mathematical approach and its significance.
+%
+% Connect graph theory, probability, linear algebra,
+% eigenvectors, and computational network analysis.
+%
+% Briefly describe the intended contribution of the project.
+
+% ============================================================
+\begin{thebibliography}{9}
+
+\bibitem{pagerank}
+L. Page, S. Brin, R. Motwani, and T. Winograd.
+\textit{The PageRank Citation Ranking: Bringing Order to the Web}.
+Technical report, Stanford University, 1999.
+
+% Add references for graph theory, Markov chains,
+% linear algebra, and spectral graph theory as needed.
+
+\end{thebibliography}
+
+\end{document}
