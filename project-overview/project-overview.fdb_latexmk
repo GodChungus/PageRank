@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798530842.33977 "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" "project-overview.pdf" "project-overview" 1798530844.18085 2
+["pdflatex"] 1798535650.55811 "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" "project-overview.pdf" "project-overview" 1798535652.43495 2
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1792396036 80937 69c9fe62dbfcb9bfda3cad7108b482e4 ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcsx1200.pk" 1783146568 14220 9f8eed1d322096eda3fd8e54a8b86a1f ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcsx1440.pk" 1782186698 17856 aff37eea49e2e58e1446a18cad3a9b66 ""
@@ -253,11 +253,11 @@
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1773584792 2269 91cd03da61ab1da00145ba8a81560051 ""
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1773584792 20785 8db5f0a2b2ce96dda9fac87ccab29449 ""
   "C:/Users/pgaju/texmf/tex/latex/local/evan.sty" 1771734440 29770 b9305cfa1e10857183abaea4b60464cc ""
-  "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" 1798530838 5151 c7cf613d9e0d93fd2e6648addd69579d ""
-  "project-overview.aux" 1798530843 9773 87ab82aeee9adece05325009a7f04dfa "pdflatex"
-  "project-overview.pre" 1798530842 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "project-overview.tex" 1798530838 5151 c7cf613d9e0d93fd2e6648addd69579d ""
-  "project-overview.toc" 1798530843 1860 b4ff863b8e40635fa79aa4b1c0cbbebc "pdflatex"
+  "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" 1798535647 6034 4589bb3baf2144dd97fbd76e36aa3c5c ""
+  "project-overview.aux" 1798535652 9774 049d4414a6507a5f78fcd0662dc46cca "pdflatex"
+  "project-overview.pre" 1798535651 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "project-overview.tex" 1798535647 6034 4589bb3baf2144dd97fbd76e36aa3c5c ""
+  "project-overview.toc" 1798535652 1860 b4ff863b8e40635fa79aa4b1c0cbbebc "pdflatex"
   (generated)
   "project-overview.aux"
   "project-overview.log"
