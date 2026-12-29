@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798529782.98305 "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" "project-overview.pdf" "project-overview" 1798529785.42344 2
+["pdflatex"] 1798530561.53144 "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" "project-overview.pdf" "project-overview" 1798530562.80856 2
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1792396036 80937 69c9fe62dbfcb9bfda3cad7108b482e4 ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1765890771 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/pgaju/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs5.tfm" 1765890772 684 3a51bd4fd9600428d5264cf25f04bb9a ""
@@ -223,12 +223,12 @@
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/tex/latex/yhmath/omxyhex.fd" 1584531306 433 6f009616205848d6bf5a6cf4ba5366c1 ""
   "C:/Users/pgaju/AppData/Local/Programs/MiKTeX/tex/latex/yhmath/yhmath.sty" 1584531306 4974 0d87ecb9c52cb398cf8866a2c0fb9d8d ""
   "C:/Users/pgaju/texmf/tex/latex/local/evan.sty" 1771734440 29770 b9305cfa1e10857183abaea4b60464cc ""
-  "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" 1798529769 6587 4747448f3aaf2f3ede66f61c5c562531 ""
-  "project-overview.aux" 1798529784 2841 8ebcba63421e3defae18eaa6442f95e1 "pdflatex"
-  "project-overview.out" 1798529784 3640 62064f1fa53211822a1aa625db56dd31 "pdflatex"
-  "project-overview.pre" 1798529783 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "project-overview.tex" 1798529769 6587 4747448f3aaf2f3ede66f61c5c562531 ""
-  "project-overview.toc" 1798529784 1796 4c1fc44e8424da04281fcd7ea740cc94 "pdflatex"
+  "c:/Users/pgaju/PycharmProjects/PageRank/PageRank/project-overview/project-overview.tex" 1798530559 5144 fcc89bd8967c83e8c4f63e694a956484 ""
+  "project-overview.aux" 1798530562 2842 f920a90a2ad85bdbadab609ed579ab7c "pdflatex"
+  "project-overview.out" 1798530562 3640 62064f1fa53211822a1aa625db56dd31 "pdflatex"
+  "project-overview.pre" 1798530561 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "project-overview.tex" 1798530559 5144 fcc89bd8967c83e8c4f63e694a956484 ""
+  "project-overview.toc" 1798530562 1796 84ce026b3651d983706548e17c3c4855 "pdflatex"
   (generated)
   "project-overview.aux"
   "project-overview.log"
