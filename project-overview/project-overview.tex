@@ -1,5 +1,12 @@
 \documentclass[11pt]{scrartcl}
 \usepackage[sexy]{evan}
+\usepackage{answers}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=teal
+}
 
 \title{The PageRank Algorithm}
 \author{Prakrit Gajurel}
@@ -7,7 +14,18 @@
 
 \begin{document}
 
+\makeatletter
+\renewcommand{\tableofcontents}{%
+    \section*{\contentsname}
+    \@starttoc{toc}
+}
+\makeatother
+
 \maketitle
+
+\epigraph{Power is given only to those who dare to lower themselves and pick it up.
+Only one thing matters, one thing; to be able to dare.}
+{Fyodor Dostoevsky, Crime and Punishment.}
 
 \begin{abstract}
     Sections 2 through 5 can be skipped entirely for a first reading by the reviewing committee.
@@ -36,6 +54,10 @@ a way of estimating the importance of webpages based on the structure of hyperli
 number of incoming links to a website, PageRank also considers the importance of the pages that those links originate from, creating a 
 ranking system in which a web page is considered more important if it is linked to by other important web pages. The mathematics behind
 PageRank rely mostly on graph theory, probability, and linear algebra. \\
+
+The main objective of this project is to explore the foundations of the PageRank algorithm and understand how it can be used to determine 
+relative importance of web pages in a network. We'll explore how graph theory, probability, and linear algebra are used in it's creation, 
+and implement the algorithm in Python.
 
 \newpage
 
