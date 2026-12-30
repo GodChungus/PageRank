@@ -2,6 +2,8 @@
 \usepackage[sexy]{evan}
 \usepackage{answers}
 \usepackage{hyperref}
+\usepackage{graphicx}
+\graphicspath{{../assets/images/}}
 \hypersetup{
     colorlinks=true,
     linkcolor=blue,
@@ -28,7 +30,7 @@ Only one thing matters, one thing; to be able to dare.}
 {Fyodor Dostoevsky, Crime and Punishment.}
 
 \begin{abstract}
-    Sections 2 through 5 can be skipped entirely for a first reading by the reviewing committee.
+    Hi, what do I write here?
 \end{abstract}
 
 \tableofcontents
@@ -58,134 +60,6 @@ PageRank rely mostly on graph theory, probability, and linear algebra. \\
 The main objective of this project is to explore the foundations of the PageRank algorithm and understand how it can be used to determine 
 relative importance of web pages in a network. We'll explore how graph theory, probability, and linear algebra are used in it's creation, 
 and implement the algorithm in Python.
-
-\newpage
-
-\section{Graph-Theoretic Representation of the Web}
-
-\subsection{Directed Graphs}
-
-% Define a directed graph G = (V,E).
-%
-% Interpret vertices as webpages and directed edges as hyperlinks.
-%
-% Include a small illustrative graph.
-
-\subsection{Adjacency Matrices}
-
-% Introduce the adjacency matrix A of a directed graph.
-
-\[
-A_{ij} =
-\begin{cases}
-1 & \text{if page } i \text{ links to page } j, \\
-0 & \text{otherwise}.
-\end{cases}
-\]
-
-% Explain how the matrix encodes the hyperlink structure
-% of the network.
-
-\subsection{The Problem of Ranking}
-
-% Explain why in-degree alone is insufficient.
-%
-% Introduce the idea that links from important pages should
-% contribute more to the importance of a destination page.
-
-\newpage
-
-\section{The PageRank Model}
-
-\subsection{The Random Surfer}
-
-% Introduce a hypothetical surfer navigating the web by
-% randomly following hyperlinks.
-%
-% Explain how long-term visitation probabilities can represent
-% webpage importance.
-
-\subsection{Transition Probabilities}
-
-% Define a transition probability matrix P.
-%
-% Explain how outgoing links determine transition probabilities.
-%
-% Briefly address pages with no outgoing links.
-
-\subsection{Teleportation and the Damping Factor}
-
-% Explain the possibility of jumping to a randomly selected page
-% rather than following a hyperlink.
-%
-% Introduce the damping factor d.
-
-\newpage
-
-\section{Mathematical Formulation of PageRank}
-
-\subsection{The PageRank Equation}
-
-% Define the PageRank vector r and the teleportation vector v.
-%
-% Introduce the iterative PageRank equation.
-
-\[
-\mathbf{r}_{k+1}
-=
-dP^T\mathbf{r}_k
-+
-(1-d)\mathbf{v}.
-\]
-
-% Explain each term and the meaning of iteration.
-
-\subsection{Stationary Distributions}
-
-% Explain the notion of a stationary probability distribution.
-%
-% Describe the PageRank vector as a fixed point of the
-% modified transition process.
-
-\subsection{The Eigenvector Interpretation}
-
-% Introduce the modified transition matrix G.
-%
-% Explain how the converged PageRank vector satisfies
-% an eigenvector equation.
-
-\[
-G^T\mathbf{r}=\mathbf{r}.
-\]
-
-% Explain why eigenvectors provide a natural mathematical
-% framework for recursively defined network importance.
-
-\newpage
-
-\section{Computational Method}
-
-\subsection{Iterative Computation}
-
-% Explain the initialization of PageRank scores and the
-% repeated application of the PageRank equation.
-
-% Introduce a convergence criterion.
-
-\[
-\|\mathbf{r}_{k+1}-\mathbf{r}_k\| < \varepsilon.
-\]
-
-% Explain the meaning of epsilon and the stopping condition.
-
-\subsection{Implementation and Efficiency}
-
-% Describe the proposed Python implementation.
-%
-% Discuss matrix operations and sparse graph representations.
-%
-% Briefly introduce the possible C++ implementation and
-% performance comparison.
 
 \newpage
 
